@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>IKAN · Staff daily work</title>
+<style>body{margin:0;font:16px/1.5 system-ui;color:#251c22;background:#f6f5f4}main{margin:10vh auto;max-width:560px;padding:24px}small{color:#a10d30;font-weight:bold;letter-spacing:2px}a{display:block;padding:18px;margin:14px 0;color:white;background:#a10d30;border-radius:10px;font-weight:bold;text-decoration:none}a+a{background:#271c23}p{color:#635761}</style>
+<main><small>IKAN · OPERATIONS</small><h1>Staff daily work</h1><p id="notice">Sign in with an authorized account to record a shift or review completed work.</p>
+<a id="form" href="https://ikan-staff-work-18dec26.ikaninc.chatgpt.site/form">Daily work form →</a>
+<a id="dashboard" href="https://ikan-staff-work-18dec26.ikaninc.chatgpt.site/dashboard">Management dashboard →</a></main>
+<script>
+const view=new URLSearchParams(location.search).get("view");
+if(view==="form"||view==="dashboard"){
+const link=document.getElementById(view);
+document.getElementById("notice").textContent="Opening the secure "+(view==="form"?"form":"dashboard")+"… If prompted, sign in with an authorized account.";
+location.replace(link.href);
+}
+</script></html>
